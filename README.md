@@ -1,11 +1,10 @@
-## Hi, I’m Xvanaty 👋
+## Selected projects
 
-I like following a request from a click in the browser to the server and back. My next goal is to automate testing and deployment with CI/CD.
+**Three Card Poker** &nbsp; · &nbsp; `Java` `JavaFX` `TCP`  
+The server deals cards and calculates payouts. The desktop client handles network traffic on a background thread to keep the interface responsive.
 
-### What I work with
+**Chicago traffic cameras** &nbsp; · &nbsp; `Python` `SQLite`  
+A tool for exploring Chicago traffic camera data and comparing violation counts by location.
 
-| Area | Tools and languages |
-| --- | --- |
-| Web applications | `React` `JavaScript` `Vite` |
-| Systems and networking | `C` `C++` `Java` `Linux` |
-| Data and scripting | `Python` `SQL` `SQLite` |
+**Unix shell** &nbsp; · &nbsp; `C` `Linux`  
+A command interpreter that launches programs as child processes and waits for them to finish.
